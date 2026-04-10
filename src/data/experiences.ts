@@ -8,8 +8,15 @@ interface Experience {
 
 export const experiences: Experience[] = [
   {
+    logo: "/assets/images/education/tru.png",
+    dates: "Mar 2026 - Apr 2026",
+    role: "Student Systems Operations Specialist",
+    company: "Thompson Rivers University, Kamloops, BC",
+    description: "Supporting university systems operations, ensuring smooth day-to-day functionality of student-facing platforms and infrastructure."
+  },
+  {
     logo: "/assets/images/experiences/d.ico",
-    dates: "Feb 2023 - Present",
+    dates: "Feb 2023 - Mar 2026",
     role: "IT Solutions & Systems Consultant",
     company: "Digitronics, Kamloops, BC",
     description: "Specializing in secure full-stack applications and scalable on-prem/cloud infrastructure for growing businesses."
